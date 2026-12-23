@@ -1,0 +1,12 @@
+Package: iperf3-test-platform
+Version: 2.0.2
+Section: net
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.8)
+Recommends: iperf3, python3-pyqt6 | python3-pyqt5 | python3-pyside6.qtwidgets | python3-pyside6, python3-psutil, iproute2
+Maintainer: Iperf3 Test Platform
+Description: Universal cross-platform iperf3 dual-end client/server test platform
+ Universal Architecture:all GUI workbench shared across all Jetson platforms
+ (Thor / Orin / NX / Nano), Ubuntu Linux and Windows with NIC IP binding,
+ LAN peer discovery, live throughput charting, batch queues and report export.

@@ -1,0 +1,13 @@
+{
+  "display_name": "iperf3 双端打流平台",
+  "package_name": "iperf3-test-platform",
+  "exe_name": "Jetson_iperf3打流_Win部署端",
+  "deb_build_script": "scripts/build_deb.py",
+  "deb_dist_dir": "dist",
+  "exe_dist_dir": "dist",
+  "deb_glob": "*.deb",
+  "remote_install_dir": "/opt/iperf3-test-platform",
+  "service_name": "",
+  "web_port": null,
+  "sync_paths": ["app", "main.py"]
+}

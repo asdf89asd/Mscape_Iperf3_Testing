@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iperf3-test-platform"
+version = "2.0.0"
+description = "Cross-platform iperf3 dual-end client/server test platform for Windows and Jetson Linux"
+requires-python = ">=3.8,<3.15"
+dependencies = [
+    "PySide6>=6.6; python_version >= '3.9'",
+    "PyQt5>=5.15; python_version < '3.9'",
+    "psutil>=5.9",
+]
+
+[tool.setuptools]
+packages = ["app"]

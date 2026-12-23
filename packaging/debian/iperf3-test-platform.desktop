@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=iperf3 双端测试平台
+Comment=Windows 与 Jetson Linux 双端 iperf3 客户端/服务端测试工具
+Exec=iperf3-test-platform
+Icon=network-transmit-receive
+Terminal=false
+Type=Application
+Categories=Network;Utility;
